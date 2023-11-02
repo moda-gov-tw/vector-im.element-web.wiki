@@ -73,6 +73,13 @@ docker compose up –build
 
 第一次執行需要等待些許時間初始化。
 
+### 建立翻譯設定檔
+
+* 檔案格式：`JSON 巢狀結構`
+* 語言篩選：`^(en|zh_Hant)$`
+* 檔案遮罩：`src/i18n/strings/*.json`
+* 新翻譯模版：`src/i18n/strings/en_EN.json`
+
 ## 建立 Element
 
 這裡以 element-web 建立 Demo 測試網站，其專案的翻譯字串來自 matrix-react-sdk 專案。由於 Element 翻譯流程是直接到官方上游翻譯平台直接貢獻，雖然官方會規律釋出新功能與更新翻譯文檔，但是無明確的釋出時程可供參考，因此當我們在官方上游翻譯完成後，會將翻譯檔案匯出再匯入到團隊臨時的 matrix-react-sdk 專案並合併至測試網站。
